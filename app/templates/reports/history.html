@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}History{% endblock %}
+{% block page_title %}Analysis history{% endblock %}
+{% block content %}
+<ul class="nav nav-pills mb-3" role="tablist">
+  <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill"
+      data-bs-target="#tab-activity" type="button">Activity ({{ analyses|length }})</button></li>
+  <li class="nav-item"><button class="nav-link" data-bs-toggle="pill"
+      data-bs-target="#tab-questions" type="button">Saved questions ({{ questions|length }})</button></li>
+</ul>
+<div class="tab-content">
+  <div class="tab-pane fade show active" id="tab-activity">
+    <div class="card"><div class="card-body">
+      {% if analyses %}
+      <div class="table-responsive"><table class="table table-sm align-middle mb-0">
+        <thead><tr><th>When</th><th>Type</th><th>Dataset</th><th>What</th><th>Details</th></tr></thead>
+        <tbody>
+        {% for a in analyses %}
+          <tr>
+            <td class="text-nowrap">{{ a.created_at.strftime('%d %b %Y, %H:%M') }}</td>
+            <td><span class="badge-soft badge-indigo">{{ a.analysis_type }}</span></td>
+            <td>{{ a.original_filename }}</td>
+            <td>{{ a.title }}</td>
+            <td class="small text-muted">{{ a.description }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table></div>
+      {% else %}
+      <div class="empty-state py-4">Nothing yet. Upload and analyse a dataset.</div>
+      {% endif %}
+    </div></div>
+  </div>
+  <div class="tab-pane fade" id="tab-questions">
+    <div class="card"><div class="card-body">
+      {% if questions %}
+        {% for q in questions %}
+        <div class="border-bottom py-2">
+          <div class="section-note">{{ q.created_at.strftime('%d %b %Y, %H:%M') }} - {{ q.original_filename }}
+            <span class="badge-soft {{ 'badge-indigo' if q.answer_source == 'ai' else '' }}">
+              {{ 'AI' if q.answer_source == 'ai' else 'Offline' }}</span></div>
+          <div><b>Q:</b> {{ q.question }}</div>
+          <div style="white-space: pre-wrap;"><b>A:</b> {{ q.answer }}</div>
+        </div>
+        {% endfor %}
+      {% else %}
+      <div class="empty-state py-4">No questions asked yet.</div>
+      {% endif %}
+    </div></div>
+  </div>
+</div>
+{% endblock %}

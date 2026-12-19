@@ -1,0 +1,44 @@
+# Secrets - NEVER commit these
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# User data created while the app runs
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local database files and backups
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+# Database exports
+database/*.sql
+
+# Error logs
+error.txt
+*.log
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Backup files
+*.backup
+*.bak

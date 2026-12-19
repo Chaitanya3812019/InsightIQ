@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}AI assistant{% endblock %}
+{% block page_title %}AI business assistant{% endblock %}
+{% block content %}
+{% include "_dataset_tabs.html" %}
+
+<div id="assistant" data-dataset-id="{{ dataset.id }}" data-ai="{{ 'yes' if ai_configured else 'no' }}">
+
+  {% if ai_configured %}
+  <div class="alert alert-success d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <span>{{ icon('spark', 18) }} AI provider configured (model: <b>{{ model }}</b>).
+      If it fails, the built-in offline analyst answers instead.</span>
+    <button class="btn btn-sm btn-outline-success" id="test-ai-btn">Test AI connection</button>
+  </div>
+  {% else %}
+  <div class="alert alert-warning">
+    <div class="fw-semibold mb-1">{{ icon('spark', 18) }} AI is not configured: offline mode</div>
+    No <code>AI_API_KEY</code> was found in your <code>.env</code> file, so the assistant answers with
+    its built-in analyst rules. Every number is still real and calculated from your data.
+    To enable AI-written explanations, add your key to <code>.env</code> and restart the server
+    (see the Setup Guide, section "Gemini API key").
+    <div class="mt-2"><button class="btn btn-sm btn-outline-secondary" id="test-ai-btn">
+      Check AI configuration</button></div>
+  </div>
+  {% endif %}
+  <div id="ai-test-result" class="alert d-none"></div>
+
+  <div class="row g-3">
+    <div class="col-lg-6">
+      <div class="card h-100"><div class="card-body">
+        <div class="card-title-row">
+          <h5>Business insights</h5>
+          <span class="badge-soft" id="ai-mode"></span>
+        </div>
+        <p class="section-note">Five insights and practical recommendations for this dataset.</p>
+        <button class="btn btn-primary btn-sm mb-3" id="insights-btn">
+          {{ icon('spark', 15) }} Generate insights</button>
+        <div id="insights-box" class="section-note">Click the button to generate insights.</div>
+      </div></div>
+    </div>
+    <div class="col-lg-6">
+      <div class="card h-100"><div class="card-body">
+        <h5>Ask a question</h5>
+        <div class="mb-2" id="chips">
+          <span class="chip">Which category earned the most?</span>
+          <span class="chip">What is the total profit?</span>
+          <span class="chip">What are the top products?</span>
+          <span class="chip">What is the sales growth?</span>
+          <span class="chip">What is the forecast?</span>
+        </div>
+        <div id="chat" class="chat-box mb-2"></div>
+        <div class="input-group">
+          <input type="text" class="form-control" id="question" maxlength="500"
+                 placeholder="e.g. How did Fashion perform in 2024?" aria-label="Question">
+          <button class="btn btn-primary" id="ask-btn">Ask</button>
+        </div>
+        <div class="form-text">Numbers are calculated by Python first; the assistant only explains them.</div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="card mt-3"><div class="card-body">
+    <div class="card-title-row"><h5>Saved questions for this dataset</h5>
+      <a href="{{ url_for('reports.history') }}" class="small">All history</a></div>
+    {% if history %}
+      {% for q in history %}
+      <div class="border-bottom py-2">
+        <div class="section-note">{{ q.created_at.strftime('%d %b %Y, %H:%M') }}
+          <span class="badge-soft {{ 'badge-indigo' if q.answer_source == 'ai' else '' }}">
+            {{ 'AI' if q.answer_source == 'ai' else 'Offline' }}</span></div>
+        <div><b>Q:</b> {{ q.question }}</div>
+        <div style="white-space: pre-wrap;"><b>A:</b> {{ q.answer }}</div>
+      </div>
+      {% endfor %}
+    {% else %}
+      <div class="empty-state py-4" id="no-history">No saved questions yet. Ask something above.</div>
+    {% endif %}
+  </div></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/assistant.js') }}"></script>
+{% endblock %}

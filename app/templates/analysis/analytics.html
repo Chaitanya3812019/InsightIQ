@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Analytics{% endblock %}
+{% block page_title %}Analytics{% endblock %}
+{% block content %}
+{% include "_dataset_tabs.html" %}
+
+<div id="app" data-dataset-id="{{ dataset.id }}">
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+    <div class="section-note">All figures are calculated live from your cleaned data.</div>
+    <div class="d-flex flex-wrap gap-2">
+      <button class="btn btn-outline-secondary btn-sm" id="snapshot-btn">
+        {{ icon('clock', 15) }} Save snapshot</button>
+      <form method="post"
+            action="{{ url_for('reports.create_report', dataset_id=dataset.id, kind='pdf') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="btn btn-outline-primary btn-sm">{{ icon('download', 15) }} PDF report</button>
+      </form>
+      <form method="post"
+            action="{{ url_for('reports.create_report', dataset_id=dataset.id, kind='excel') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="btn btn-outline-primary btn-sm">{{ icon('download', 15) }} Excel report</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="status" class="alert alert-info d-none"></div>
+
+  <div class="card mb-3"><div class="card-body py-3">
+    <div class="row g-2 align-items-end">
+      <div class="col-6 col-md-2">
+        <label class="form-label small mb-1" for="f-start">From</label>
+        <input type="date" class="form-control form-control-sm" id="f-start"
+               value="{{ options.date_min }}" min="{{ options.date_min }}" max="{{ options.date_max }}">
+      </div>
+      <div class="col-6 col-md-2">
+        <label class="form-label small mb-1" for="f-end">To</label>
+        <input type="date" class="form-control form-control-sm" id="f-end"
+               value="{{ options.date_max }}" min="{{ options.date_min }}" max="{{ options.date_max }}">
+      </div>
+      <div class="col-6 col-md-3">
+        <label class="form-label small mb-1" for="f-category">Category</label>
+        <select class="form-select form-select-sm" id="f-category"
+                {{ 'disabled' if not options.categories }}>
+          <option value="">All</option>
+          {% for c in options.categories %}<option>{{ c }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="col-6 col-md-3">
+        <label class="form-label small mb-1" for="f-region">Region</label>
+        <select class="form-select form-select-sm" id="f-region"
+                {{ 'disabled' if not options.regions }}>
+          <option value="">All</option>
+          {% for r in options.regions %}<option>{{ r }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="col-12 col-md-2 d-flex gap-2">
+        <button class="btn btn-primary btn-sm flex-fill" id="apply-btn">Apply</button>
+        <button class="btn btn-outline-secondary btn-sm" id="reset-btn">Reset</button>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="row g-3 mb-3" id="kpi-cards"></div>
+
+  <ul class="nav nav-pills mb-3" role="tablist">
+    <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill"
+        data-bs-target="#tab-overview" type="button">Overview</button></li>
+    <li class="nav-item"><button class="nav-link" id="eda-tab-btn" data-bs-toggle="pill"
+        data-bs-target="#tab-eda" type="button">Explore data (EDA)</button></li>
+  </ul>
+
+  <div class="tab-content">
+    <div class="tab-pane fade show active" id="tab-overview">
+      <div id="empty-msg" class="alert alert-warning d-none">No data matches these filters.</div>
+      <div class="row g-3">
+        <div class="col-12"><div class="card"><div class="card-body p-2">
+          <div id="chart-revenue_trend"></div></div></div></div>
+        <div class="col-lg-6"><div class="card"><div class="card-body p-2">
+          <div id="chart-revenue_vs_profit"></div></div></div></div>
+        <div class="col-lg-6"><div class="card"><div class="card-body p-2">
+          <div id="chart-top_products"></div></div></div></div>
+        <div class="col-lg-6"><div class="card"><div class="card-body p-2">
+          <div id="chart-category_share"></div></div></div></div>
+        <div class="col-lg-6"><div class="card"><div class="card-body p-2">
+          <div id="chart-region_revenue"></div></div></div></div>
+        <div class="col-12"><div class="card"><div class="card-body">
+          <h6>Top products</h6>
+          <div class="table-responsive"><table class="table table-sm mb-0" id="products-table"></table></div>
+        </div></div></div>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="tab-eda">
+      <div id="eda-loading" class="text-muted">Loading...</div>
+      <div id="eda-content" class="d-none">
+        <div class="card mb-3"><div class="card-body">
+          <h6>Numeric columns</h6>
+          <p class="section-note mb-2" id="eda-note"></p>
+          <div class="table-responsive"><table class="table table-sm" id="eda-numeric"></table></div>
+        </div></div>
+        <div class="row g-3">
+          <div class="col-lg-6"><div class="card"><div class="card-body p-2">
+            <div id="chart-correlation"></div></div></div></div>
+          <div class="col-lg-6"><div class="card"><div class="card-body p-2">
+            <div id="chart-histogram"></div></div></div></div>
+        </div>
+        <div class="card mt-3"><div class="card-body">
+          <h6>Text columns: most common values</h6>
+          <div id="eda-categorical" class="row g-3"></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('analysis.plotly_js') }}"></script>
+<script src="{{ url_for('static', filename='js/analytics.js') }}"></script>
+{% endblock %}

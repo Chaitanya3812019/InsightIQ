@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Dashboard{% endblock %}
+{% block page_title %}Dashboard{% endblock %}
+{% block content %}
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+  <div>
+    <h2 class="h4 fw-bold mb-0">Welcome back, {{ current_user_name.split(' ')[0] }}</h2>
+    <div class="section-note">Here is what is happening in your workspace.</div>
+  </div>
+  <a class="btn btn-primary" href="{{ url_for('datasets.upload') }}">
+    {{ icon('plus', 16) }} Upload dataset</a>
+</div>
+
+<div class="row g-3 mb-3">
+  <div class="col-6 col-xl-3"><div class="card stat-card">
+    <div class="stat-icon">{{ icon('database', 22) }}</div>
+    <div><div class="stat-num">{{ counts.datasets }}</div><div class="stat-lbl">Datasets</div></div>
+  </div></div>
+  <div class="col-6 col-xl-3"><div class="card stat-card">
+    <div class="stat-icon green">{{ icon('shield', 22) }}</div>
+    <div><div class="stat-num">{{ counts.cleaned }}</div><div class="stat-lbl">Cleaned &amp; ready</div></div>
+  </div></div>
+  <div class="col-6 col-xl-3"><div class="card stat-card">
+    <div class="stat-icon amber">{{ icon('file', 22) }}</div>
+    <div><div class="stat-num">{{ counts.reports }}</div><div class="stat-lbl">Reports created</div></div>
+  </div></div>
+  <div class="col-6 col-xl-3"><div class="card stat-card">
+    <div class="stat-icon pink">{{ icon('chat', 22) }}</div>
+    <div><div class="stat-num">{{ counts.questions }}</div><div class="stat-lbl">Questions asked</div></div>
+  </div></div>
+</div>
+
+{% if featured_id %}
+<div class="card mb-3" id="home-panel" data-dataset-id="{{ featured_id }}">
+  <div class="card-body">
+    <div class="card-title-row">
+      <div>
+        <h5>Business overview</h5>
+        <div class="section-note">Live numbers calculated from your cleaned dataset.</div>
+      </div>
+      <form method="get" class="d-flex gap-2 align-items-center">
+        <select class="form-select form-select-sm" name="dataset" aria-label="Choose dataset"
+                onchange="this.form.submit()">
+          {% for d in cleaned %}
+          <option value="{{ d.id }}" {{ 'selected' if d.id == featured_id }}>
+            {{ d.original_filename }}</option>
+          {% endfor %}
+        </select>
+        <a class="btn btn-outline-primary btn-sm text-nowrap"
+           href="{{ url_for('analysis.analytics', dataset_id=featured_id) }}">Open analytics</a>
+      </form>
+    </div>
+    <div id="home-status" class="section-note">Loading...</div>
+    <div class="row g-3 mb-3" id="home-kpis"></div>
+    <div class="row g-3">
+      <div class="col-lg-7"><div id="home-trend"></div></div>
+      <div class="col-lg-5"><div id="home-products"></div></div>
+    </div>
+  </div>
+</div>
+{% else %}
+<div class="card mb-3"><div class="card-body">
+  <div class="empty-state">
+    {{ icon('layers', 42) }}
+    <h5 class="text-dark">Let's analyse your first dataset</h5>
+    <p class="mb-3">Three quick steps: upload a CSV or Excel file, clean it, then open the analytics.
+      You can try the files in <code>sample_data/</code>.</p>
+    <a class="btn btn-primary" href="{{ url_for('datasets.upload') }}">Upload a file</a>
+  </div>
+</div></div>
+{% endif %}
+
+<div class="row g-3">
+  <div class="col-lg-7">
+    <div class="card h-100"><div class="card-body">
+      <div class="card-title-row">
+        <h5>Recent datasets</h5>
+        <a href="{{ url_for('datasets.list_datasets') }}" class="small">View all</a>
+      </div>
+      {% if recent %}
+      <div class="table-responsive">
+      <table class="table align-middle mb-0">
+        <thead><tr><th>File</th><th class="text-end">Rows</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+        {% for d in recent %}
+          <tr>
+            <td class="fw-semibold">{{ d.original_filename }}</td>
+            <td class="text-end">{{ d.row_count|num }}</td>
+            <td>{% if d.status == 'cleaned' %}<span class="badge-soft badge-green">Cleaned</span>
+                {% else %}<span class="badge-soft badge-amber">Needs cleaning</span>{% endif %}</td>
+            <td class="text-end">
+              <a class="btn btn-sm btn-outline-primary"
+                 href="{{ url_for('datasets.quality', dataset_id=d.id) }}">Open</a></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      </div>
+      {% else %}
+      <div class="empty-state py-4">No datasets yet.</div>
+      {% endif %}
+    </div></div>
+  </div>
+  <div class="col-lg-5">
+    <div class="card h-100"><div class="card-body">
+      <div class="card-title-row">
+        <h5>Recent activity</h5>
+        <a href="{{ url_for('reports.history') }}" class="small">Full history</a>
+      </div>
+      {% if activity %}
+      <ul class="activity">
+        {% for a in activity %}
+        <li>
+          <div class="dot">{{ icon({'upload': 'upload', 'cleaning': 'shield',
+                                    'kpi_snapshot': 'chart', 'ai_insight': 'spark',
+                                    'report': 'file'}[a.analysis_type], 16) }}</div>
+          <div class="min-w-0">
+            <div class="fw-semibold">{{ a.title }}</div>
+            <div class="section-note">{{ a.description }}</div>
+            <div class="section-note">{{ a.created_at.strftime('%d %b %Y, %H:%M') }}</div>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <div class="empty-state py-4">Your activity will appear here.</div>
+      {% endif %}
+    </div></div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+{% if featured_id %}
+<script src="{{ url_for('analysis.plotly_js') }}"></script>
+<script src="{{ url_for('static', filename='js/home.js') }}"></script>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,13 @@
+order_id,order_date,customer_name,region,category,product,quantity,unit_price,revenue,profit
+ORD-1,2024-01-05,Aarav Sharma,South,Electronics,Wireless Earbuds,2,2499,4998,1399.44
+ORD-2,2024-01-18,Diya Reddy,North,Fashion,Running Shoes,1,3499,3499,1049.70
+ORD-3,2024-02-02,Rahul Iyer,West,Fitness,Yoga Mat,3,899,2697,1132.74
+ORD-4,2024-02-21,Priya Patel,South,Home & Kitchen,Air Fryer,1,4599,4599,1103.76
+ORD-5,2024-03-09,Kiran Rao,East,Electronics,Smart Watch,1,5999,5999,1319.78
+ORD-6,2024-03-14,Sneha Nair,South,Fashion,Leather Wallet,2,1199,2398,959.20
+ORD-7,2024-03-27,Arjun Gupta,North,Fitness,Dumbbell Set,1,2999,2999,809.73
+ORD-8,2024-04-03,Meera Singh,West,Electronics,Bluetooth Speaker,2,3299,6598,1649.50
+ORD-9,2024-04-19,Rohan Das,South,Home & Kitchen,Cotton Bedsheet,2,1599,3198,1215.24
+ORD-10,2024-05-06,Isha Khan,East,Fashion,Denim Jacket,1,2799,2799,979.65
+ORD-11,2024-05-15,Karthik Rao,South,Fitness,Protein Powder,3,1999,5997,1199.40
+ORD-12,2024-05-28,Pooja Iyer,North,Electronics,Wireless Earbuds,1,2499,2499,699.72

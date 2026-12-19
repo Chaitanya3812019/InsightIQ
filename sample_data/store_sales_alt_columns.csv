@@ -1,0 +1,301 @@
+Invoice No,Invoice Date,Item,Department,State,Qty,Price,Total Sales,Gross Profit
+INV-10628,01/01/2024,Cotton Bedsheet,Home & Kitchen,Telangana,2,1491,2982,1116.4
+INV-10650,03/01/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1473,1473,531.94
+INV-10649,03/01/2024,Leather Wallet,Fashion,Telangana,1,1158,1158,419.5
+INV-10611,03/01/2024,Wireless Earbuds,Electronics,Andhra Pradesh,1,2331,2331,639.38
+INV-10653,05/01/2024,Air Fryer,Home & Kitchen,Andhra Pradesh,2,4519,9038,2382.64
+INV-10645,08/01/2024,Smart Watch,Electronics,Karnataka,1,5552,5552,1218.96
+INV-10642,08/01/2024,Leather Wallet,Fashion,Karnataka,1,1147,1147,522.39
+INV-10607,11/01/2024,Wireless Earbuds,Electronics,Andhra Pradesh,1,2336,2336,593.42
+INV-10623,11/01/2024,Protein Powder,Fitness,Telangana,1,1881,1881,347.02
+INV-10640,14/01/2024,Mixer Grinder,Home & Kitchen,Karnataka,1,3969,3969,899.16
+INV-10635,19/01/2024,Yoga Mat,Fitness,Karnataka,3,855,2565,1237.77
+INV-10626,22/01/2024,Mixer Grinder,Home & Kitchen,Tamil Nadu,1,3932,3932,955.25
+INV-10637,24/01/2024,Leather Wallet,Fashion,Telangana,1,1151,1151,509.57
+INV-10621,26/01/2024,Leather Wallet,Fashion,Telangana,1,1165,1165,472.45
+INV-10633,28/01/2024,Dumbbell Set,Fitness,Telangana,1,2836,2836,841.01
+INV-10603,29/01/2024,Running Shoes,Fashion,Andhra Pradesh,1,3304,3304,996.76
+INV-10612,30/01/2024,Air Fryer,Home & Kitchen,Andhra Pradesh,1,4259,4259,930.87
+INV-10652,31/01/2024,Cotton Bedsheet,Home & Kitchen,Andhra Pradesh,2,1480,2960,1014.08
+INV-10707,01/02/2024,Dumbbell Set,Fitness,Tamil Nadu,1,2878,2878,830.63
+INV-10699,06/02/2024,Dumbbell Set,Fitness,Andhra Pradesh,1,2847,2847,664.61
+INV-10708,07/02/2024,Leather Wallet,Fashion,Karnataka,1,1135,1135,440.02
+INV-10672,08/02/2024,Cotton Bedsheet,Home & Kitchen,Telangana,4,1566,6264,2107.63
+INV-10684,09/02/2024,Wireless Earbuds,Electronics,Telangana,1,2475,2475,778.65
+INV-10689,11/02/2024,Cotton Bedsheet,Home & Kitchen,Tamil Nadu,1,1534,1534,609.95
+INV-10662,12/02/2024,Mixer Grinder,Home & Kitchen,Karnataka,1,3899,3899,1005.16
+INV-10666,16/02/2024,Wireless Earbuds,Electronics,Andhra Pradesh,1,2409,2409,585.24
+INV-10704,17/02/2024,Denim Jacket,Fashion,Karnataka,3,2612,7836,2630.86
+INV-10671,19/02/2024,Cotton Bedsheet,Home & Kitchen,Telangana,4,1511,6044,2287.18
+INV-10668,25/02/2024,Wireless Earbuds,Electronics,Andhra Pradesh,1,2401,2401,735.12
+INV-10740,02/03/2024,Yoga Mat,Fitness,Karnataka,2,856,1712,739.47
+INV-10720,02/03/2024,Cotton Bedsheet,Home & Kitchen,Karnataka,1,1485,1485,502.07
+INV-10766,03/03/2024,Dumbbell Set,Fitness,Andhra Pradesh,2,2858,5716,1527.16
+INV-10748,03/03/2024,Leather Wallet,Fashion,Tamil Nadu,2,1105,2210,825.31
+INV-10723,06/03/2024,Yoga Mat,Fitness,Karnataka,1,875,875,356.5
+INV-10732,07/03/2024,Running Shoes,Fashion,Karnataka,1,3478,3478,1057.45
+INV-10726,08/03/2024,Dumbbell Set,Fitness,Andhra Pradesh,2,2806,5612,1444.68
+INV-10753,15/03/2024,Running Shoes,Fashion,Andhra Pradesh,4,3282,13128,3679.08
+INV-10734,16/03/2024,Denim Jacket,Fashion,Telangana,2,2703,5406,1729.95
+INV-10763,17/03/2024,Protein Powder,Fitness,Karnataka,1,1877,1877,415.79
+INV-10724,17/03/2024,Protein Powder,Fitness,Telangana,1,1894,1894,364.43
+INV-10765,18/03/2024,Running Shoes,Fashion,Karnataka,1,3228,3228,1003.62
+INV-10749,19/03/2024,Denim Jacket,Fashion,Andhra Pradesh,2,2723,5446,1686.1
+INV-10711,20/03/2024,Denim Jacket,Fashion,Karnataka,1,2698,2698,929.17
+INV-10741,21/03/2024,Air Fryer,Home & Kitchen,Tamil Nadu,2,4418,8836,2400.95
+INV-10738,22/03/2024,Wireless Earbuds,Electronics,Karnataka,1,2490,2490,658.68
+INV-10729,24/03/2024,Running Shoes,Fashion,Karnataka,1,3474,3474,1119.1
+INV-10721,25/03/2024,Protein Powder,Fitness,Tamil Nadu,1,1961,1961,420.1
+INV-10759,27/03/2024,Leather Wallet,Fashion,Andhra Pradesh,2,1131,2262,974.75
+INV-10751,28/03/2024,Air Fryer,Home & Kitchen,Karnataka,1,4481,4481,1039.14
+INV-10731,29/03/2024,Wireless Earbuds,Electronics,Tamil Nadu,1,2422,2422,753.21
+INV-10755,31/03/2024,Denim Jacket,Fashion,Telangana,1,2772,2772,1031.37
+INV-10743,31/03/2024,Cotton Bedsheet,Home & Kitchen,Andhra Pradesh,1,1523,1523,522.99
+INV-10717,31/03/2024,Leather Wallet,Fashion,Tamil Nadu,3,1188,3564,1257.68
+INV-10797,01/04/2024,Bluetooth Speaker,Electronics,Andhra Pradesh,1,3086,3086,656.77
+INV-10794,07/04/2024,Wireless Earbuds,Electronics,Andhra Pradesh,1,2417,2417,667.67
+INV-10799,07/04/2024,Air Fryer,Home & Kitchen,Andhra Pradesh,3,4442,13326,3302.26
+INV-10796,11/04/2024,Smart Watch,Electronics,Telangana,1,5863,5863,1338.49
+INV-10787,11/04/2024,Yoga Mat,Fitness,Telangana,1,871,871,393.63
+INV-10808,14/04/2024,Leather Wallet,Fashion,Telangana,1,1113,1113,488.19
+INV-10803,19/04/2024,Dumbbell Set,Fitness,Tamil Nadu,1,2867,2867,745.09
+INV-10824,20/04/2024,Dumbbell Set,Fitness,Telangana,2,2917,5834,1646.51
+INV-10779,22/04/2024,Air Fryer,Home & Kitchen,Telangana,2,4251,8502,1837.63
+INV-10776,27/04/2024,Dumbbell Set,Fitness,Tamil Nadu,2,2817,5634,1361.8
+INV-10807,28/04/2024,Mixer Grinder,Home & Kitchen,Tamil Nadu,1,3773,3773,923.87
+INV-10812,29/04/2024,Yoga Mat,Fitness,Andhra Pradesh,3,855,2565,1160.19
+INV-10784,29/04/2024,Leather Wallet,Fashion,Andhra Pradesh,2,1136,2272,871.82
+INV-10793,30/04/2024,Dumbbell Set,Fitness,Karnataka,1,2917,2917,690.24
+INV-10778,30/04/2024,Leather Wallet,Fashion,Tamil Nadu,2,1115,2230,976.78
+INV-10813,30/04/2024,Bluetooth Speaker,Electronics,Telangana,2,3288,6576,1546.67
+INV-10853,01/05/2024,Running Shoes,Fashion,Andhra Pradesh,1,3488,3488,1061.98
+INV-10878,02/05/2024,Wireless Earbuds,Electronics,Karnataka,1,2451,2451,693.76
+INV-10867,05/05/2024,Denim Jacket,Fashion,Karnataka,1,2615,2615,893.49
+INV-10830,06/05/2024,Protein Powder,Fitness,Telangana,2,1901,3802,869.53
+INV-10850,06/05/2024,Mixer Grinder,Home & Kitchen,Tamil Nadu,1,3759,3759,956.65
+INV-10885,08/05/2024,Bluetooth Speaker,Electronics,Karnataka,4,3291,13164,3752.48
+INV-10866,10/05/2024,Mixer Grinder,Home & Kitchen,Karnataka,1,3873,3873,1077.93
+INV-10872,13/05/2024,Air Fryer,Home & Kitchen,Karnataka,1,4308,4308,1094.73
+INV-10847,15/05/2024,Denim Jacket,Fashion,Karnataka,1,2689,2689,831.8
+INV-10844,18/05/2024,Wireless Earbuds,Electronics,Telangana,1,2369,2369,636.69
+INV-10828,21/05/2024,Denim Jacket,Fashion,Telangana,2,2624,5248,2018.11
+INV-10832,22/05/2024,Running Shoes,Fashion,Karnataka,1,3374,3374,1081.84
+INV-10873,22/05/2024,Cotton Bedsheet,Home & Kitchen,Karnataka,3,1550,4650,1962.53
+INV-10840,24/05/2024,Protein Powder,Fitness,Telangana,1,1868,1868,389.96
+INV-10875,26/05/2024,Running Shoes,Fashion,Andhra Pradesh,1,3383,3383,990.72
+INV-10879,28/05/2024,Yoga Mat,Fitness,Karnataka,1,871,871,395.7
+INV-10858,28/05/2024,Wireless Earbuds,Electronics,Karnataka,1,2472,2472,656.03
+INV-10861,29/05/2024,Leather Wallet,Fashion,Andhra Pradesh,2,1159,2318,790.74
+INV-10883,30/05/2024,Dumbbell Set,Fitness,Telangana,1,2988,2988,834.05
+INV-10836,30/05/2024,Protein Powder,Fitness,Andhra Pradesh,2,1896,3792,745.41
+INV-10881,31/05/2024,Yoga Mat,Fitness,Tamil Nadu,1,832,832,390.2
+INV-10916,02/06/2024,Running Shoes,Fashion,Tamil Nadu,2,3316,6632,1963.18
+INV-10946,05/06/2024,Cotton Bedsheet,Home & Kitchen,Telangana,2,1554,3108,1277.87
+INV-10906,07/06/2024,Protein Powder,Fitness,Telangana,1,1846,1846,342.68
+INV-10930,09/06/2024,Leather Wallet,Fashion,Karnataka,1,1104,1104,478.6
+INV-10900,09/06/2024,Leather Wallet,Fashion,Telangana,3,1193,3579,1311.12
+INV-10896,10/06/2024,Running Shoes,Fashion,Tamil Nadu,1,3414,3414,1130.36
+INV-10922,11/06/2024,Running Shoes,Fashion,Andhra Pradesh,4,3354,13416,3551.76
+INV-10886,12/06/2024,Yoga Mat,Fitness,Andhra Pradesh,1,871,871,326.63
+INV-10919,12/06/2024,Denim Jacket,Fashion,Telangana,2,2754,5508,1861.61
+INV-10934,13/06/2024,Dumbbell Set,Fitness,Andhra Pradesh,1,2813,2813,711.39
+INV-10931,14/06/2024,Running Shoes,Fashion,Karnataka,1,3246,3246,905.49
+INV-10929,14/06/2024,Smart Watch,Electronics,Karnataka,1,5996,5996,1468.18
+INV-10912,14/06/2024,Yoga Mat,Fitness,Andhra Pradesh,1,867,867,328.01
+INV-10888,15/06/2024,Running Shoes,Fashion,Telangana,2,3317,6634,2137.24
+INV-10941,17/06/2024,Wireless Earbuds,Electronics,Karnataka,1,2351,2351,747.55
+INV-10909,17/06/2024,Smart Watch,Electronics,Tamil Nadu,2,5742,11484,2815.55
+INV-10895,19/06/2024,Wireless Earbuds,Electronics,Telangana,2,2442,4884,1377.21
+INV-10910,19/06/2024,Smart Watch,Electronics,Andhra Pradesh,4,5569,22276,4943.37
+INV-10893,21/06/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1524,1524,597.4
+INV-10926,22/06/2024,Mixer Grinder,Home & Kitchen,Telangana,1,3698,3698,862.37
+INV-10942,23/06/2024,Smart Watch,Electronics,Karnataka,3,5519,16557,3157.29
+INV-10902,25/06/2024,Leather Wallet,Fashion,Telangana,2,1127,2254,929.09
+INV-10913,26/06/2024,Dumbbell Set,Fitness,Andhra Pradesh,1,2997,2997,747.96
+INV-10899,29/06/2024,Leather Wallet,Fashion,Karnataka,1,1122,1122,432.24
+INV-10943,30/06/2024,Running Shoes,Fashion,Telangana,1,3308,3308,916.48
+INV-10952,02/07/2024,Yoga Mat,Fitness,Andhra Pradesh,2,841,1682,754.77
+INV-10983,05/07/2024,Yoga Mat,Fitness,Telangana,1,890,890,348.65
+INV-10979,05/07/2024,Protein Powder,Fitness,Tamil Nadu,1,1915,1915,365.56
+INV-10982,07/07/2024,Dumbbell Set,Fitness,Karnataka,1,2870,2870,822.73
+INV-11004,07/07/2024,Protein Powder,Fitness,Andhra Pradesh,1,1846,1846,338.14
+INV-10966,07/07/2024,Wireless Earbuds,Electronics,Karnataka,1,2444,2444,624.82
+INV-10996,08/07/2024,Protein Powder,Fitness,Andhra Pradesh,3,1903,5709,1178.52
+INV-10969,10/07/2024,Dumbbell Set,Fitness,Telangana,4,2791,11164,3281.96
+INV-10957,12/07/2024,Denim Jacket,Fashion,Telangana,1,2695,2695,998.6
+INV-10990,13/07/2024,Smart Watch,Electronics,Andhra Pradesh,1,5731,5731,1112.96
+INV-10956,13/07/2024,Wireless Earbuds,Electronics,Andhra Pradesh,3,2306,6918,2082.31
+INV-10995,13/07/2024,Yoga Mat,Fitness,Tamil Nadu,2,846,1692,722.57
+INV-10948,14/07/2024,Leather Wallet,Fashion,Andhra Pradesh,1,1103,1103,498.31
+INV-10958,14/07/2024,Bluetooth Speaker,Electronics,Tamil Nadu,2,3074,6148,1541.5
+INV-10992,16/07/2024,Yoga Mat,Fitness,Karnataka,3,843,2529,951.65
+INV-10954,16/07/2024,Leather Wallet,Fashion,Telangana,2,1117,2234,882.86
+INV-10988,17/07/2024,Leather Wallet,Fashion,Andhra Pradesh,1,1187,1187,501.99
+INV-10970,20/07/2024,Protein Powder,Fitness,Andhra Pradesh,1,1919,1919,386.27
+INV-10949,20/07/2024,Running Shoes,Fashion,Andhra Pradesh,2,3469,6938,2176.55
+INV-10999,21/07/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1598,1598,563.7
+INV-10968,26/07/2024,Leather Wallet,Fashion,Tamil Nadu,4,1135,4540,2028.9
+INV-10960,26/07/2024,Running Shoes,Fashion,Tamil Nadu,1,3337,3337,1051.77
+INV-10965,26/07/2024,Wireless Earbuds,Electronics,Andhra Pradesh,3,2307,6921,1663.52
+INV-10955,27/07/2024,Leather Wallet,Fashion,Andhra Pradesh,2,1121,2242,801.87
+INV-10953,28/07/2024,Mixer Grinder,Home & Kitchen,Andhra Pradesh,2,3948,7896,1828.82
+INV-10985,28/07/2024,Yoga Mat,Fitness,Tamil Nadu,1,867,867,398.41
+INV-10947,29/07/2024,Cotton Bedsheet,Home & Kitchen,Andhra Pradesh,3,1563,4689,1706.16
+INV-10959,30/07/2024,Running Shoes,Fashion,Andhra Pradesh,1,3340,3340,1124.62
+INV-11006,31/07/2024,Wireless Earbuds,Electronics,Karnataka,1,2333,2333,579.35
+INV-10984,31/07/2024,Smart Watch,Electronics,Telangana,2,5672,11344,2221.17
+INV-11043,02/08/2024,Protein Powder,Fitness,Andhra Pradesh,1,1901,1901,368.22
+INV-11032,08/08/2024,Protein Powder,Fitness,Karnataka,1,1912,1912,381.73
+INV-11056,08/08/2024,Bluetooth Speaker,Electronics,Andhra Pradesh,1,3092,3092,867.1
+INV-11067,09/08/2024,Protein Powder,Fitness,Andhra Pradesh,1,1955,1955,399.67
+INV-11023,10/08/2024,Running Shoes,Fashion,Andhra Pradesh,2,3247,6494,1698.05
+INV-11038,11/08/2024,Running Shoes,Fashion,Telangana,1,3221,3221,848.85
+INV-11019,11/08/2024,Yoga Mat,Fitness,Tamil Nadu,1,846,846,388.2
+INV-11044,12/08/2024,Running Shoes,Fashion,Telangana,1,3392,3392,883.54
+INV-11025,13/08/2024,Mixer Grinder,Home & Kitchen,Karnataka,4,3931,15724,3995.31
+INV-11039,14/08/2024,Air Fryer,Home & Kitchen,Andhra Pradesh,1,4486,4486,920.58
+INV-11057,15/08/2024,Air Fryer,Home & Kitchen,Karnataka,1,4422,4422,915.91
+INV-11052,16/08/2024,Denim Jacket,Fashion,Tamil Nadu,4,2665,10660,3353.04
+INV-11017,17/08/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1582,1582,550.86
+INV-11042,20/08/2024,Leather Wallet,Fashion,Tamil Nadu,3,1141,3423,1306.97
+INV-11034,20/08/2024,Yoga Mat,Fitness,Karnataka,2,888,1776,773.94
+INV-11068,20/08/2024,Dumbbell Set,Fitness,Karnataka,2,2775,5550,1395.47
+INV-11041,21/08/2024,Wireless Earbuds,Electronics,Andhra Pradesh,2,2481,4962,1463.51
+INV-11066,25/08/2024,Leather Wallet,Fashion,Karnataka,1,1119,1119,415.44
+INV-11047,27/08/2024,Smart Watch,Electronics,Telangana,1,5838,5838,1281.69
+INV-11048,28/08/2024,Air Fryer,Home & Kitchen,Tamil Nadu,4,4387,17548,4575.49
+INV-11033,28/08/2024,Mixer Grinder,Home & Kitchen,Tamil Nadu,1,3729,3729,1073.19
+INV-11080,01/09/2024,Denim Jacket,Fashion,Telangana,4,2661,10644,3197.08
+INV-11118,02/09/2024,Yoga Mat,Fitness,Tamil Nadu,1,829,829,354.7
+INV-11094,02/09/2024,Wireless Earbuds,Electronics,Tamil Nadu,2,2413,4826,1285.4
+INV-11136,03/09/2024,Leather Wallet,Fashion,Telangana,1,1137,1137,438.28
+INV-11129,06/09/2024,Running Shoes,Fashion,Andhra Pradesh,2,3328,6656,2237.45
+INV-11086,07/09/2024,Leather Wallet,Fashion,Andhra Pradesh,1,1140,1140,504.8
+INV-11098,10/09/2024,Cotton Bedsheet,Home & Kitchen,Andhra Pradesh,1,1525,1525,546.37
+INV-11099,11/09/2024,Bluetooth Speaker,Electronics,Andhra Pradesh,2,3076,6152,1502.02
+INV-11088,12/09/2024,Cotton Bedsheet,Home & Kitchen,Tamil Nadu,4,1526,6104,2464.12
+INV-11114,12/09/2024,Yoga Mat,Fitness,Andhra Pradesh,1,872,872,364.27
+INV-11105,14/09/2024,Smart Watch,Electronics,Karnataka,4,5962,23848,4971.26
+INV-11092,15/09/2024,Yoga Mat,Fitness,Karnataka,2,876,1752,683.63
+INV-11104,17/09/2024,Leather Wallet,Fashion,Karnataka,1,1174,1174,490.66
+INV-11109,19/09/2024,Wireless Earbuds,Electronics,Andhra Pradesh,4,2420,9680,2630.98
+INV-11115,22/09/2024,Denim Jacket,Fashion,Telangana,2,2759,5518,1911.28
+INV-11102,23/09/2024,Protein Powder,Fitness,Karnataka,1,1866,1866,382.87
+INV-11113,24/09/2024,Bluetooth Speaker,Electronics,Telangana,4,3115,12460,2855.27
+INV-11083,25/09/2024,Smart Watch,Electronics,Andhra Pradesh,1,5819,5819,1127.59
+INV-11089,25/09/2024,Denim Jacket,Fashion,Karnataka,1,2753,2753,952.51
+INV-11117,27/09/2024,Air Fryer,Home & Kitchen,Andhra Pradesh,1,4396,4396,1184.19
+INV-11084,27/09/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1482,1482,517.89
+INV-11077,27/09/2024,Yoga Mat,Fitness,Telangana,3,880,2640,1072.67
+INV-11124,28/09/2024,Leather Wallet,Fashion,Andhra Pradesh,2,1187,2374,943.08
+INV-11101,28/09/2024,Air Fryer,Home & Kitchen,Tamil Nadu,2,4599,9198,2259.54
+INV-11090,30/09/2024,Protein Powder,Fitness,Andhra Pradesh,3,1973,5919,1288.54
+INV-11075,30/09/2024,Protein Powder,Fitness,Tamil Nadu,1,1962,1962,370.84
+INV-11158,01/10/2024,Running Shoes,Fashion,Tamil Nadu,1,3266,3266,888.48
+INV-11212,02/10/2024,Denim Jacket,Fashion,Telangana,1,2696,2696,837.08
+INV-11191,02/10/2024,Running Shoes,Fashion,Andhra Pradesh,2,3342,6684,1759.68
+INV-11154,04/10/2024,Yoga Mat,Fitness,Andhra Pradesh,1,863,863,380.05
+INV-11165,04/10/2024,Wireless Earbuds,Electronics,Tamil Nadu,2,2480,4960,1587.4
+INV-11174,05/10/2024,Wireless Earbuds,Electronics,Karnataka,4,2479,9916,2400.77
+INV-11200,06/10/2024,Cotton Bedsheet,Home & Kitchen,Andhra Pradesh,2,1502,3004,1270.28
+INV-11193,07/10/2024,Denim Jacket,Fashion,Telangana,3,2767,8301,2702.46
+INV-11153,09/10/2024,Smart Watch,Electronics,Andhra Pradesh,1,5974,5974,1511.41
+INV-11188,09/10/2024,Air Fryer,Home & Kitchen,Telangana,3,4514,13542,3189.42
+INV-11222,10/10/2024,Bluetooth Speaker,Electronics,Telangana,1,3199,3199,720.02
+INV-11195,10/10/2024,Protein Powder,Fitness,Andhra Pradesh,1,1884,1884,392.04
+INV-11140,10/10/2024,Air Fryer,Home & Kitchen,Tamil Nadu,1,4584,4584,1125.11
+INV-11183,11/10/2024,Yoga Mat,Fitness,Andhra Pradesh,1,887,887,372.24
+INV-11181,11/10/2024,Protein Powder,Fitness,Telangana,1,1989,1989,386.05
+INV-11218,12/10/2024,Smart Watch,Electronics,Karnataka,1,5938,5938,1463.31
+INV-11207,15/10/2024,Running Shoes,Fashion,Tamil Nadu,3,3294,9882,2582.05
+INV-11173,15/10/2024,Cotton Bedsheet,Home & Kitchen,Telangana,3,1512,4536,1848.76
+INV-11163,17/10/2024,Bluetooth Speaker,Electronics,Tamil Nadu,2,3278,6556,1540.24
+INV-11155,20/10/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1528,1528,586.31
+INV-11178,22/10/2024,Bluetooth Speaker,Electronics,Tamil Nadu,1,3046,3046,696.22
+INV-11211,22/10/2024,Leather Wallet,Fashion,Andhra Pradesh,1,1121,1121,460.34
+INV-11170,22/10/2024,Mixer Grinder,Home & Kitchen,Karnataka,4,3994,15976,4169.48
+INV-11175,22/10/2024,Cotton Bedsheet,Home & Kitchen,Andhra Pradesh,3,1545,4635,1558.57
+INV-11172,24/10/2024,Cotton Bedsheet,Home & Kitchen,Tamil Nadu,1,1523,1523,632.38
+INV-11171,25/10/2024,Protein Powder,Fitness,Tamil Nadu,2,1850,3700,700.63
+INV-11157,29/10/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1582,1582,632.26
+INV-11307,01/11/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1590,1590,586.84
+INV-11311,01/11/2024,Air Fryer,Home & Kitchen,Telangana,3,4291,12873,3136.31
+INV-11246,02/11/2024,Protein Powder,Fitness,Andhra Pradesh,1,1976,1976,345.1
+INV-11303,02/11/2024,Yoga Mat,Fitness,Karnataka,2,863,1726,700.94
+INV-11245,05/11/2024,Protein Powder,Fitness,Karnataka,1,1913,1913,336.92
+INV-11242,05/11/2024,Leather Wallet,Fashion,Telangana,1,1197,1197,467.93
+INV-11306,06/11/2024,Air Fryer,Home & Kitchen,Andhra Pradesh,2,4539,9078,2467.59
+INV-11282,07/11/2024,Mixer Grinder,Home & Kitchen,Tamil Nadu,3,3831,11493,2711.87
+INV-11310,08/11/2024,Yoga Mat,Fitness,Andhra Pradesh,1,865,865,363.37
+INV-11226,08/11/2024,Cotton Bedsheet,Home & Kitchen,Karnataka,1,1575,1575,600.35
+INV-11295,09/11/2024,Leather Wallet,Fashion,Andhra Pradesh,2,1131,2262,793.19
+INV-11273,10/11/2024,Cotton Bedsheet,Home & Kitchen,Andhra Pradesh,1,1533,1533,522.59
+INV-11278,11/11/2024,Running Shoes,Fashion,Andhra Pradesh,1,3349,3349,1080.76
+INV-11250,11/11/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1545,1545,624.18
+INV-11253,11/11/2024,Yoga Mat,Fitness,Karnataka,1,847,847,330.05
+INV-11254,11/11/2024,Mixer Grinder,Home & Kitchen,Telangana,1,3745,3745,1069.03
+INV-11258,12/11/2024,Cotton Bedsheet,Home & Kitchen,Karnataka,2,1540,3080,1021.35
+INV-11239,12/11/2024,Protein Powder,Fitness,Karnataka,1,1950,1950,377.51
+INV-11287,13/11/2024,Smart Watch,Electronics,Andhra Pradesh,1,5951,5951,1303.18
+INV-11284,13/11/2024,Bluetooth Speaker,Electronics,Andhra Pradesh,2,3212,6424,1536.04
+INV-11281,15/11/2024,Wireless Earbuds,Electronics,Karnataka,1,2312,2312,732.54
+INV-11317,15/11/2024,Yoga Mat,Fitness,Karnataka,1,876,876,394.08
+INV-11262,16/11/2024,Bluetooth Speaker,Electronics,Telangana,1,3089,3089,661.5
+INV-11308,19/11/2024,Smart Watch,Electronics,Andhra Pradesh,3,5786,17358,3252.93
+INV-11252,20/11/2024,Yoga Mat,Fitness,Tamil Nadu,3,846,2538,1040.19
+INV-11264,20/11/2024,Leather Wallet,Fashion,Andhra Pradesh,4,1167,4668,1927.21
+INV-11231,20/11/2024,Running Shoes,Fashion,Karnataka,1,3353,3353,925.1
+INV-11292,21/11/2024,Leather Wallet,Fashion,Andhra Pradesh,2,1109,2218,897.87
+INV-11248,21/11/2024,Denim Jacket,Fashion,Karnataka,3,2710,8130,2932.74
+INV-11243,25/11/2024,Leather Wallet,Fashion,Telangana,4,1150,4600,1568.87
+INV-11261,26/11/2024,Cotton Bedsheet,Home & Kitchen,Karnataka,3,1486,4458,1909.82
+INV-11268,27/11/2024,Protein Powder,Fitness,Andhra Pradesh,1,1946,1946,374.36
+INV-11318,27/11/2024,Denim Jacket,Fashion,Telangana,3,2630,7890,2691.5
+INV-11286,27/11/2024,Bluetooth Speaker,Electronics,Andhra Pradesh,1,3245,3245,853.76
+INV-11257,27/11/2024,Running Shoes,Fashion,Karnataka,2,3412,6824,2339.61
+INV-11240,28/11/2024,Protein Powder,Fitness,Andhra Pradesh,2,1931,3862,727.13
+INV-11230,29/11/2024,Yoga Mat,Fitness,Andhra Pradesh,2,895,1790,660.22
+INV-11296,29/11/2024,Running Shoes,Fashion,Karnataka,1,3297,3297,1090.83
+INV-11265,29/11/2024,Yoga Mat,Fitness,Andhra Pradesh,2,857,1714,787.25
+INV-11384,01/12/2024,Dumbbell Set,Fitness,Andhra Pradesh,1,2793,2793,723.67
+INV-11393,01/12/2024,Protein Powder,Fitness,Tamil Nadu,1,1853,1853,379.62
+INV-11407,02/12/2024,Smart Watch,Electronics,Tamil Nadu,1,5972,5972,1206.55
+INV-11408,02/12/2024,Bluetooth Speaker,Electronics,Tamil Nadu,1,3132,3132,692.06
+INV-11405,02/12/2024,Denim Jacket,Fashion,Andhra Pradesh,2,2638,5276,1929.46
+INV-11399,02/12/2024,Yoga Mat,Fitness,Telangana,1,858,858,377.89
+INV-11360,03/12/2024,Running Shoes,Fashion,Karnataka,1,3401,3401,1091.07
+INV-11382,03/12/2024,Dumbbell Set,Fitness,Andhra Pradesh,2,2909,5818,1586.17
+INV-11344,04/12/2024,Bluetooth Speaker,Electronics,Karnataka,1,3135,3135,779.15
+INV-11392,04/12/2024,Running Shoes,Fashion,Andhra Pradesh,2,3305,6610,1724.53
+INV-11349,04/12/2024,Denim Jacket,Fashion,Tamil Nadu,2,2664,5328,1820.86
+INV-11410,04/12/2024,Leather Wallet,Fashion,Karnataka,1,1186,1186,499.82
+INV-11348,05/12/2024,Denim Jacket,Fashion,Telangana,1,2663,2663,846.22
+INV-11337,06/12/2024,Denim Jacket,Fashion,Telangana,1,2750,2750,892.2
+INV-11412,06/12/2024,Wireless Earbuds,Electronics,Andhra Pradesh,1,2480,2480,798.05
+INV-11389,07/12/2024,Dumbbell Set,Fitness,Andhra Pradesh,1,2933,2933,797.61
+INV-11357,07/12/2024,Protein Powder,Fitness,Karnataka,1,1977,1977,430.09
+INV-11415,07/12/2024,Denim Jacket,Fashion,Telangana,1,2633,2633,917.87
+INV-11386,08/12/2024,Wireless Earbuds,Electronics,Telangana,1,2440,2440,604.97
+INV-11325,08/12/2024,Bluetooth Speaker,Electronics,Andhra Pradesh,2,3104,6208,1394.8
+INV-11373,09/12/2024,Dumbbell Set,Fitness,Karnataka,2,2858,5716,1657.79
+INV-11391,10/12/2024,Denim Jacket,Fashion,Telangana,3,2701,8103,2717.35
+INV-11332,10/12/2024,Protein Powder,Fitness,Andhra Pradesh,1,1894,1894,345.61
+INV-11374,11/12/2024,Leather Wallet,Fashion,Tamil Nadu,2,1195,2390,921.58
+INV-11341,12/12/2024,Cotton Bedsheet,Home & Kitchen,Telangana,1,1572,1572,636.01
+INV-11372,12/12/2024,Mixer Grinder,Home & Kitchen,Telangana,1,3817,3817,922.14
+INV-11345,13/12/2024,Air Fryer,Home & Kitchen,Tamil Nadu,1,4520,4520,1130.21
+INV-11330,13/12/2024,Wireless Earbuds,Electronics,Telangana,1,2497,2497,606.33
+INV-11335,15/12/2024,Running Shoes,Fashion,Tamil Nadu,4,3270,13080,3485.3
+INV-11413,20/12/2024,Yoga Mat,Fitness,Karnataka,1,858,858,317.1
+INV-11327,20/12/2024,Cotton Bedsheet,Home & Kitchen,Karnataka,3,1548,4644,1603.85
+INV-11346,21/12/2024,Cotton Bedsheet,Home & Kitchen,Andhra Pradesh,2,1522,3044,1224.06
+INV-11371,22/12/2024,Bluetooth Speaker,Electronics,Andhra Pradesh,1,3250,3250,798.58
+INV-11326,23/12/2024,Wireless Earbuds,Electronics,Telangana,1,2426,2426,693.77
+INV-11411,23/12/2024,Running Shoes,Fashion,Andhra Pradesh,2,3254,6508,1754.74
+INV-11409,24/12/2024,Air Fryer,Home & Kitchen,Andhra Pradesh,4,4404,17616,4753.48
+INV-11336,25/12/2024,Yoga Mat,Fitness,Telangana,2,837,1674,725.91
+INV-11394,25/12/2024,Protein Powder,Fitness,Karnataka,2,1998,3996,687.3
+INV-11338,26/12/2024,Running Shoes,Fashion,Andhra Pradesh,1,3229,3229,1053.74
+INV-11414,31/12/2024,Protein Powder,Fitness,Karnataka,2,1936,3872,833.46
+INV-11379,31/12/2024,Cotton Bedsheet,Home & Kitchen,Tamil Nadu,1,1550,1550,543.72
+INV-11388,31/12/2024,Cotton Bedsheet,Home & Kitchen,Karnataka,1,1562,1562,649.86

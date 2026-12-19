@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Upload data{% endblock %}
+{% block page_title %}Upload data{% endblock %}
+{% block content %}
+<div class="row g-3">
+  <div class="col-lg-7">
+    <div class="card"><div class="card-body p-4">
+      <h5 class="mb-3">Upload a dataset</h5>
+      <form method="post" enctype="multipart/form-data">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <label class="dropzone d-block" data-dropzone data-max-mb="{{ max_upload_mb }}" for="file">
+          {{ icon('upload', 40) }}
+          <div class="fw-semibold mt-2">Drag a file here or click to browse</div>
+          <div class="section-note">CSV or Excel (.xlsx), up to {{ max_upload_mb }} MB</div>
+          <div class="mt-2 fw-semibold text-primary" data-file-label>No file chosen</div>
+          <input class="d-none" type="file" id="file" name="file" accept=".csv,.xlsx" required>
+        </label>
+        <button class="btn btn-primary mt-3" data-upload-submit>Upload and check</button>
+      </form>
+    </div></div>
+  </div>
+  <div class="col-lg-5">
+    <div class="card"><div class="card-body">
+      <h5>What should my file contain?</h5>
+      <p class="section-note">The first row must hold column names. Required for analysis:</p>
+      <ul>
+        <li>a <b>date</b> column</li>
+        <li>a <b>revenue</b> (sales amount) column, or <b>quantity</b> and <b>unit price</b></li>
+      </ul>
+      <p class="section-note mb-1">Helpful extras: order id, product, category, region, customer, profit.
+        Column names can be anything: you can map them on the next page.</p>
+      <hr>
+      <h6>What happens next</h6>
+      <ol class="mb-0 section-note">
+        <li>The file is validated and stored privately.</li>
+        <li>A data-quality report shows missing values, duplicates and type problems.</li>
+        <li>You clean the data with one click and open the analytics.</li>
+      </ol>
+    </div></div>
+  </div>
+</div>
+{% endblock %}

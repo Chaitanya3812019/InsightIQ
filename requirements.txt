@@ -1,0 +1,31 @@
+# Web framework
+Flask>=3.0,<4
+
+# MySQL driver (cryptography is needed for MySQL 8 password login)
+PyMySQL>=1.1,<2
+cryptography>=42
+
+# Settings from the .env file
+python-dotenv>=1.0,<2
+
+# Data analysis and machine learning
+pandas>=2.2,<4
+numpy>=1.26,<3
+openpyxl>=3.1,<4
+scikit-learn>=1.4,<2
+
+# Charts (plotly = dashboard, matplotlib = charts inside the PDF report)
+plotly>=5.20,<8
+matplotlib>=3.8,<4
+
+# PDF reports
+reportlab>=4.0,<6
+
+# Calling the AI API
+requests>=2.31,<3
+
+# Production web server (used in Day 11 deployment)
+gunicorn>=22.0
+
+# Testing
+pytest>=8.0

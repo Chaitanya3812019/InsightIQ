@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Welcome{% endblock %}
+{% block content %}
+<section class="hero text-center">
+  <h1 class="display-5 fw-bold">Turn your sales data into decisions</h1>
+  <p class="lead mx-auto mb-4" style="max-width: 660px;">
+    Upload a CSV or Excel file. InsightIQ cleans it, calculates your business KPIs, draws
+    interactive dashboards, forecasts the next three months and explains the results in plain English.
+  </p>
+  <a class="btn btn-light btn-lg me-2" href="{{ url_for('auth.register') }}">Get started free</a>
+  <a class="btn btn-outline-light btn-lg" href="{{ url_for('auth.login') }}">Login</a>
+</section>
+
+<div class="row g-4 mt-1">
+  {% for name, title, text in [
+    ("upload", "1. Upload", "CSV or Excel files, validated and stored safely."),
+    ("shield", "2. Clean", "Missing values, duplicates and wrong data types fixed automatically."),
+    ("chart", "3. Analyse", "Revenue, profit, growth, top products and a trend forecast."),
+    ("spark", "4. Ask", "Questions answered from numbers Python calculated, never guessed."),
+  ] %}
+  <div class="col-md-6 col-lg-3">
+    <div class="card h-100"><div class="card-body">
+      <div class="stat-icon mb-3">{{ icon(name, 22) }}</div>
+      <h5 class="card-title">{{ title }}</h5>
+      <p class="card-text text-muted mb-0">{{ text }}</p>
+    </div></div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

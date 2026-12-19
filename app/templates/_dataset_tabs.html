@@ -1,0 +1,28 @@
+{# Sub-navigation shown on every dataset page. Usage: {% include "_dataset_tabs.html" %} #}
+{% from "_icons.html" import icon %}
+<div class="dataset-head">
+  <div class="min-w-0">
+    <div class="eyebrow">Dataset</div>
+    <h2 class="dataset-title" title="{{ dataset.original_filename }}">{{ dataset.original_filename }}</h2>
+  </div>
+  <div class="d-flex flex-wrap gap-2">
+    <span class="badge-soft">{{ dataset.file_type|upper }}</span>
+    {% if dataset.status == 'cleaned' %}
+    <span class="badge-soft badge-green">Cleaned</span>
+    {% else %}
+    <span class="badge-soft badge-amber">Needs cleaning</span>
+    {% endif %}
+    <span class="badge-soft">{{ dataset.row_count|num }} rows</span>
+  </div>
+</div>
+<ul class="dataset-tabs">
+  <li><a class="{{ 'active' if request.endpoint == 'datasets.quality' }}"
+         href="{{ url_for('datasets.quality', dataset_id=dataset.id) }}">
+      {{ icon('shield', 16) }} Quality &amp; cleaning</a></li>
+  <li><a class="{{ 'active' if request.endpoint == 'analysis.analytics' }}"
+         href="{{ url_for('analysis.analytics', dataset_id=dataset.id) }}">
+      {{ icon('chart', 16) }} Analytics</a></li>
+  <li><a class="{{ 'active' if request.endpoint == 'ai.assistant' }}"
+         href="{{ url_for('ai.assistant', dataset_id=dataset.id) }}">
+      {{ icon('spark', 16) }} AI assistant</a></li>
+</ul>
